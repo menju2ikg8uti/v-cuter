@@ -13,7 +13,7 @@ jobs:
       - name: Run a multi-line script
         run: |
           URL_V="https://ee633fj.cloudatacdn.com/u5kj36xek3g3sdgge4ru6ikhcg5jazoxkaxbda4hoslpylnnvhx3hsij6a4a/SSIS-393.mp4?token=5e24nsba5xqw4440yxk93voe&expiry=1773513142394"
-          curl -L $URL_V -o SSIS-393.mp4
+          curl -L https://ee633fj.cloudatacdn.com/u5kj36xek3g3sdgge4ru6ikhcg5jazoxkaxbda4hoslpylnnvhx3hsij6a4a/SSIS-393.mp4?token=5e24nsba5xqw4440yxk93voe&expiry=1773513142394 -o SSIS-393.mp4
       - name: Upload APK as Artifact
         uses: actions/upload-artifact@v5
         with:
